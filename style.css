@@ -1,0 +1,89 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    background-color: white;
+}
+
+#Heading {
+    color: red;
+    margin: 20px;
+    justify-content: center;
+    position: flex;
+}
+
+#name {
+    color: black;
+    margin: 20px;
+    justify-content: center;
+    position: flex;
+}
+
+#obj {
+    color: red;
+    margin: 20px;
+    justify-content: center;
+    position: flex;
+}
+
+#para {
+    color: black;
+    margin: 20px;
+    justify-content: center;
+    position: flex;
+}
+
+#Heading1 {
+    color: red;
+    margin: 20px;
+    justify-content: center;
+    position: flex;
+}
+
+#language {
+    color: black;
+    margin: 20px;
+    justify-content: center;
+    position: flex;
+}
+
+#Heading2 {
+    color: red;
+    margin: 20px;
+    justify-content: center;
+    position: flex;
+}
+
+#education {
+    color: black;
+    margin: 20px;
+    justify-content: center;
+    position: flex;
+}
+
+#Heading3 {
+    color: red;
+    margin: 20px;
+    justify-content: center;
+    position: flex;
+}
+
+#experience {
+    color: black;
+    margin: 20px;
+    justify-content: center;
+    position: flex;
+}
+
+#info {
+    color: red;
+    margin: 20px;
+    justify-content: center;
+    position: flex;
+}
+
+#p{
+    color: black;
+    margin: 20px;
+    justify-content: center;
+    position: flex;
+}
